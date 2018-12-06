@@ -1,5 +1,3 @@
-# Testing guide for Sprint 14
-
 ## Issue #549: 
 
 Responsiveness of the Transcription page
