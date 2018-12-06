@@ -41,17 +41,17 @@ Admin dashboard improvements
 As a community manager, performing checks on the current activity on the live site
 
 ## Steps or guidance: 
-Every asset field should be linked to the source field in loc.gov
-Set list filters on status
-Able to text search in each section
-When adding a new campaign or project it autocompletes
-Add navigation links to related objects – e.g. jump from a project to its assets
-Truncate large fields in list displays
-Add publish/unpublish admin list actions
-Add active/inactive admin list actions
-In admin page for a user, link to their transcription activity
-In admin transcriptions page be able to search on usernames
-Admins are able to filter users by when their account was created and whether it is activated
+* Every asset field should be linked to the source field in loc.gov
+* Set list filters on status
+* Able to text search in each section
+* When adding a new campaign or project it autocompletes
+* Add navigation links to related objects – e.g. jump from a project to its assets
+* Truncate large fields in list displays
+* Add publish/unpublish admin list actions
+* Add active/inactive admin list actions
+* In admin page for a user, link to their transcription activity
+* In admin transcriptions page be able to search on usernames
+* Admins are able to filter users by when their account was created and whether it is activated
 
 If you are unable to complete any of the actions above, submit a bug ticket. If you are able to complete everything above but would like to be able to perform other actions or can see improvements add an new feature issue to the backlog. 
 
