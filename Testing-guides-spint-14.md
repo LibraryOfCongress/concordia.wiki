@@ -32,6 +32,31 @@ What is the experience like? If there are improvements to make add an new featur
 
 ---
 
+## Issue #203: 
+
+Admin dashboard improvements
+
+## Persona: 
+
+As a community manager, performing checks on the current activity on the live site
+
+## Steps or guidance: 
+Every asset field should be linked to the source field in loc.gov
+Set list filters on status
+Able to text search in each section
+When adding a new campaign or project it autocompletes
+Add navigation links to related objects – e.g. jump from a project to its assets
+Truncate large fields in list displays
+Add publish/unpublish admin list actions
+Add active/inactive admin list actions
+In admin page for a user, link to their transcription activity
+In admin transcriptions page be able to search on usernames
+Admins are able to filter users by when their account was created and whether it is activated
+
+If you are unable to complete any of the actions above, submit a bug ticket. If you are able to complete everything above but would like to be able to perform other actions or can see improvements add an new feature issue to the backlog. 
+
+---
+
 ## Issue #624 & #654 : 
 
 CAPTCHA as a gate when a user hits the rate limit
@@ -49,7 +74,7 @@ CAPTCHA as a gate when a user hits the rate limit
 
 What are the error messages that come up? 
 
-Submit a bug ticket if you are unable to complete a task or a new feature if you are able to complete the task but could be improved
+Submit a bug ticket if you are unable to complete a task or a new feature if you are able to complete the task but could be improved. Provide screen shots to help provide context to your feedback or request. 
 
 
 
