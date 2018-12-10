@@ -20,6 +20,8 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ## Issue #: 616
 
+**Assigned to lalg**
+
 Updating static content from Admin Dashboard
 
 ## Persona: 
@@ -62,6 +64,8 @@ What is your experience like? If you are unable to complete the tasks above or d
 
 ## Issue #: 550
 
+**Assigned to vvh**
+
 Implementing the carousel
 
 ## Persona: 
@@ -78,6 +82,8 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 ---
 
 ## Issue #: 603
+
+**Assigned to vvh** 
 
 Bug fix when a user hits edit while reviewing
 
@@ -98,6 +104,8 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ## Issue #: 385
 
+**Assigned to lalg**
+
 Related to #385, there is now a general site report in the Admin Dashboard
 
 ## Persona: 
@@ -116,3 +124,18 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ---
 
+## Issue #: 647
+
+Status filtering would be consistent from campaign, project, item, and asset
+
+## Persona:
+General volunteer looking to work in a specific path like reviewing or transcribing
+
+## Steps or guidance: 
+1. Go to a campaign
+2. Click on one of the status filtering options
+3. Click on a project, then item, then asset 
+4. Repeat for other statuses
+
+### How to provide feedback 
+If you are unable to complete these tasks submit a bug or if there are additional features you would like to see, submit a new features tickets
