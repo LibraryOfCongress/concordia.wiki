@@ -46,9 +46,9 @@ Update to registered user profile
 
 ## Persona: 
 
-As a registered user, I want to be able to go back the page I was working on
-As a registered user, I want to see the total number of contributions next to or under the My Contributions section header on the profile page.
-As a registered user, I want to be able to see when I participated in a transcription and its current state
+- As a registered user, I want to be able to go back the page I was working on
+- As a registered user, I want to see the total number of contributions next to or under the My Contributions section header on the profile page.
+- As a registered user, I want to be able to see when I participated in a transcription and its current state
 
 ## Steps or guidance: 
 
@@ -57,28 +57,6 @@ As a registered user, explore your user profile. What about this page is helpful
 ### How to provide feedback 
 What is your experience like? If you are unable to complete the tasks above or doesn't work as expected submit a bug ticket or if there are additional features you would like to see, submit a new features ticket. Please be specific about what you expect to see and provide screenshots.
 
-
-
-
-
---- 
-
-## Issue #: 532, 156, & 676
-
-Update to registered user profile 
-
-## Persona: 
-
-As a registered user, I want to be able to go back the page I was working on
-As a registered user, I want to see the total number of contributions next to or under the My Contributions section header on the profile page.
-As a registered user, I want to be able to see when I participated in a transcription and its current state
-
-## Steps or guidance: 
-
-As a registered user, explore your user profile. What about this page is helpful? 
-
-### How to provide feedback 
-What is your experience like? If you are unable to complete the tasks above or doesn't work as expected submit a bug ticket or if there are additional features you would like to see, submit a new features tickets
 
 ---
 
