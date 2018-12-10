@@ -8,8 +8,6 @@ As a community manager, I want to be able to set the order of the campaigns on t
 
 ## Steps or guidance: 
 
-Or be detailed to address a bug ex. 
-
 * 1. Sign in to your account 
 * 2. Go to `Admin pages` 
 * 3. Click on `Campaigns` 
@@ -29,8 +27,6 @@ Updating static content from Admin Dashboard
 As a community manager, I want to be able to update static pages from the Admin dashboard
 
 ## Steps or guidance: 
-
-Or be detailed to address a bug ex. 
 
 * 1. Sign in to your account 
 * 2. Go to `Admin pages` 
@@ -109,11 +105,9 @@ Bug fix when a user hits edit while reviewing
 
 ## Persona: 
 
-As a registered volunteer, I want to edit a transcrition that has been submitted for review
+As a registered volunteer, I want to edit a transcription that has been submitted for review
 
 ## Steps or guidance: 
-
-Or be detailed to address a bug ex. 
 
 * 1. Sign in to your account 
 * 2. Go to a transcription that needs to be reviewed
@@ -133,8 +127,6 @@ Related to #385, there is now a general site report in the Admin Dashboard
 As a community manager, I want to generate the latest site report 
 
 ## Steps or guidance: 
-
-Or be detailed to address a bug ex. 
 
 * 1. Sign in to your account 
 * 2. Go to `Admin pages` 
