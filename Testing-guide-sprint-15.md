@@ -1,4 +1,4 @@
-## Issue #: 521 & 474
+## Issue #: 521 & 474 - *Done*
 
 Campaign ordering on homepage and campaign page
 
@@ -18,7 +18,9 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ---
 
-## Issue #: 616
+## Issue #: 616 
+
+Feedback in #722
 
 **Assigned to lalg**
 
@@ -62,7 +64,7 @@ What is your experience like? If you are unable to complete the tasks above or d
 
 ---
 
-## Issue #: 550
+## Issue #: 550 - Done with the merge of #715
 
 **Assigned to vvh**
 
@@ -81,7 +83,7 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ---
 
-## Issue #: 603
+## Issue #: 603 - Done
 
 **Assigned to vvh** 
 
@@ -102,7 +104,9 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ---
 
-## Issue #: 385
+## Issue #: 385 
+
+Feedback on issue #720
 
 **Assigned to lalg**
 
@@ -124,7 +128,7 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ---
 
-## Issue #: 647
+## Issue #: 647 - Done
 
 Status filtering would be consistent from campaign, project, item, and asset
 
