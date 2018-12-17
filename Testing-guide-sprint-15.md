@@ -44,7 +44,8 @@ If you are unable to complete these tasks submit a bug or if there are additiona
 
 ---
 
-## Issue #: 532, 156, & 676
+## Issue #: 532, 156, & 676 - Done
+
 
 Update to registered user profile 
 
