@@ -20,10 +20,10 @@
 # Asset view:
 
 ### Print-friendly stylesheet for transcription page
-Go to any transcription (completed transcriptions offer the best use case for this feature)
-Right click or command + p
-Click print
-See preview or print the page 
+1. Go to any transcription (completed transcriptions offer the best use case for this feature)
+1. Right click or command + p
+1. Click print
+1. See preview or print the page 
 
 ### Call to action text on transcription page specific to status
 For each status, there is now a call to action text for users
