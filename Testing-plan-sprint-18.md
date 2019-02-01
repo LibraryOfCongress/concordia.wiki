@@ -8,8 +8,8 @@
 * Check redirect: Open a new browser and type crowd-dev.loc.gov/latest 
 * Add latest text on the simple page:
 1. Go to admin
-2. Click on simple page and copy the text from /latest/
-3. Add text to /about/
+1. Click on simple page and copy the text from /latest/
+1. Add text to /about/
 
 # Review process improvements - test these all together 
 
