@@ -13,9 +13,9 @@
 
 # Review process improvements - test these all together 
 
-In the filter, "Submitted for Review" status is now changed to "Needs Review"
-After accepting or submitting a transcription a user can "Review a new page" from the message dialogue
-A user can reopen transcription for edit after they Submit for review
+### In the filter, "Submitted for Review" status is now changed to "Needs Review"
+### After accepting or submitting a transcription a user can "Review a new page" from the message dialogue
+### A user can reopen transcription for edit after they Submit for review
 
 # Asset view:
 
