@@ -5,8 +5,11 @@
 1. Click lets go from the Review panel in the carousel
 
 ## Latest link is now removed from navigation bar and redirects to `/about`
-* Check redirect: Open a new browser and type crowd-dev.loc.gov/latest 
-* Add latest text on the simple page:
+**Check redirect**
+1. Open a new browser 
+1. type crowd-dev.loc.gov/latest 
+
+**Add latest text on the simple page:**
 1. Go to admin
 1. Click on simple page and copy the text from /latest/
 1. Add text to /about/
