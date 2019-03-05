@@ -1,0 +1,5 @@
+# Homepages
+AAPB FixIt - http://fixitplus.americanarchive.org/
+
+# Tutorials
+American Libraries Magazine (static overlay illustrating button actions rather than interactive)
